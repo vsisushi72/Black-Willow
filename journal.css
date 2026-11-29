@@ -719,3 +719,74 @@ body {
 .desktop .dmenu-btn:hover {
   background: var(--teal);
 }
+
+/* ---------- Buscador (se dibuja fuera de las pantallas escaladas) ---------- */
+.buscador {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(20, 20, 20, .6);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 70px 16px 0;
+}
+
+.buscador[hidden] {
+  display: none;
+}
+
+.buscador-caja {
+  width: 100%;
+  max-width: 520px;
+  background: var(--ink);
+  border: 1px solid #fff;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.buscador-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  background: var(--teal-dark);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 18px;
+  outline: none;
+}
+
+.buscador-input::placeholder {
+  color: rgba(255, 255, 255, .6);
+}
+
+.buscador-lista {
+  list-style: none;
+  margin-top: 8px;
+  max-height: 55vh;
+  overflow-y: auto;
+}
+
+.buscador-lista li {
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.buscador-lista li.activo,
+.buscador-lista li:hover {
+  background: var(--teal);
+}
+
+.buscador-lista li.buscador-vacio {
+  cursor: default;
+  color: rgba(255, 255, 255, .6);
+}
+
+.buscador-lista li.buscador-vacio:hover {
+  background: none;
+}
