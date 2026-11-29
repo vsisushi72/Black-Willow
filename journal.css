@@ -680,3 +680,42 @@ body {
   border: 0;
   background: none;
 }
+
+/* Menú hamburguesa de escritorio: se abre debajo de la barra superior */
+.desktop .dburger img {
+  width: 24px;
+  height: 24px;
+}
+
+.desktop .dmenu {
+  position: absolute;
+  right: 40px;
+  top: 88px;
+  z-index: 20;
+  min-width: 220px;
+  padding: 16px;
+  background: var(--ink);
+  border: 1px solid #fff;
+  border-radius: 0 0 12px 12px;
+}
+
+.desktop .dmenu[hidden] {
+  display: none;
+}
+
+.desktop .dmenu-btn {
+  display: block;
+  padding: 10px 16px;
+  background: var(--teal-dark);
+  border: 1px solid #fff;
+  border-radius: 8px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: 18px;
+}
+
+.desktop .dmenu-btn:hover {
+  background: var(--teal);
+}

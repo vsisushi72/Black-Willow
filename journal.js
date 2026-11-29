@@ -36,3 +36,19 @@ document.querySelectorAll('.play').forEach((btn) => {
     btn.hidden = true;
   });
 });
+
+/* Hamburguesa de escritorio: muestra u oculta el menú con el botón de Willow Pass */
+document.querySelectorAll('.dburger').forEach((btn) => {
+  const menu = btn.parentElement.querySelector('.dmenu');
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    menu.hidden = !menu.hidden;
+    btn.setAttribute('aria-expanded', String(!menu.hidden));
+  });
+  document.addEventListener('click', (e) => {
+    if (!menu.contains(e.target)) {
+      menu.hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
