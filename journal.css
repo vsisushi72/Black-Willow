@@ -127,6 +127,7 @@ body {
 
 /* ---------- Botones de icono (hamburguesa, lupa, tienda) ---------- */
 .icon {
+  display: block;
   position: absolute;
   border: 0;
   background: none;
